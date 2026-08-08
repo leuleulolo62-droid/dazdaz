@@ -8180,7 +8180,7 @@
 					Size = dim2(0, 1, 0, 12),
 					BorderSizePixel = 0,
 					BackgroundColor3 = themes.preset.outline
-				}) library:apply_theme(main_holder, "outline", "BackgroundColor3") 
+				}) library:apply_theme(Frame, "outline", "BackgroundColor3") 
 				
 				local UIListLayout = library:create("UIListLayout", {
 					Parent = TextButton,
@@ -8205,7 +8205,7 @@
 					Size = dim2(1, 0, 0, 1),
 					BorderSizePixel = 0,
 					BackgroundColor3 = themes.preset.outline
-				}) library:apply_theme(main_holder, "outline", "BackgroundColor3") 
+				}) library:apply_theme(line, "outline", "BackgroundColor3") 
 
 				path.instance = TextButton
 				path.line = line
